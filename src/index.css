@@ -1,0 +1,101 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+:root {
+  color-scheme: dark;
+  --studio-bg: #0d0f13;
+  --studio-panel: #13171e;
+  --studio-elevated: #1a2029;
+  --studio-border: #252d3a;
+  --studio-accent: #38bdf8;
+  /* Authentic Steam Client & Store Palette (used strictly inside preview canvas) */
+  --steam-topbar: #171a21;
+  --steam-bg: #1b2838;
+  --steam-bg-deep: #101822;
+  --steam-card: #16202d;
+  --steam-hover: #213245;
+  --steam-blue: #66c0f4;
+  --steam-text: #c7d5e0;
+  --steam-muted: #8f98a0;
+  --steam-discount-bg: #4c6b22;
+  --steam-discount-fg: #beee11;
+  --steam-play: #5ba32b;
+  --steam-play-bright: #75b022;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--studio-bg);
+  color: #e6edf5;
+  margin: 0;
+}
+
+.font-steam {
+  font-family: "Motiva Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+/* Custom sleek scrollbars for studio panels */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0d0f13;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #28313f;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3a4659;
+}
+
+/* Checkerboard background for transparent PNG previews (Library Logo) */
+.checkerboard-dark {
+  background-color: #161b22;
+  background-image:
+    linear-gradient(45deg, #212832 25%, transparent 25%),
+    linear-gradient(-45deg, #212832 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, #212832 75%),
+    linear-gradient(-45deg, transparent 75%, #212832 75%);
+  background-size: 16px 16px;
+  background-position: 0 0, 0 8px, 8px -8px, -8px 0px;
+}
+
+/* Steam Store subtle background glow */
+.steam-store-canvas {
+  background: radial-gradient(ellipse at 50% 0%, #22384e 0%, #1b2838 42%, #141e2a 100%);
+}
+
+/* Steam Library metallic sheen on hover */
+.steam-library-card {
+  position: relative;
+  overflow: hidden;
+  transition: transform 180ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 180ms ease;
+}
+
+.steam-library-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(125deg, rgba(255, 255, 255, 0.14) 0%, rgba(255, 255, 255, 0) 45%);
+  opacity: 0;
+  transition: opacity 180ms ease;
+  pointer-events: none;
+}
+
+.steam-library-card:hover {
+  transform: translateY(-4px) scale(1.03);
+  box-shadow: 0 14px 28px rgba(0, 0, 0, 0.55);
+}
+
+.steam-library-card:hover::after {
+  opacity: 1;
+}
