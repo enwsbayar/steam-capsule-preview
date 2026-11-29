@@ -348,7 +348,7 @@ export const COMPETITOR_GAMES: CompetitorGame[] = [
   {
     id: 'comp-1',
     title: 'Veil of Thorns',
-    image: '/samples/comp-1.jpg',
+    image: `${import.meta.env.BASE_URL}samples/comp-1.jpg`,
     releaseDate: { en: 'Aug 22, 2026', tr: '22 Ağu 2026' },
     price: '$11.99',
     originalPrice: '$14.99',
@@ -364,7 +364,7 @@ export const COMPETITOR_GAMES: CompetitorGame[] = [
   {
     id: 'comp-2',
     title: 'Sunroot Cafe',
-    image: '/samples/comp-2.jpg',
+    image: `${import.meta.env.BASE_URL}samples/comp-2.jpg`,
     releaseDate: { en: 'Sep 3, 2026', tr: '03 Eyl 2026' },
     price: '$12.49',
     reviewTone: 'positive',
@@ -378,7 +378,7 @@ export const COMPETITOR_GAMES: CompetitorGame[] = [
   {
     id: 'comp-3',
     title: 'Iron Protocol',
-    image: '/samples/comp-3.jpg',
+    image: `${import.meta.env.BASE_URL}samples/comp-3.jpg`,
     releaseDate: { en: 'Sep 19, 2026', tr: '19 Eyl 2026' },
     price: '$17.49',
     originalPrice: '$24.99',

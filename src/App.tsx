@@ -54,7 +54,7 @@ function buildDemoAssets(title: string): Partial<Record<CapsuleSlotId, UploadedA
     header: {
       id: 'demo-header',
       slotId: 'header',
-      url: '/samples/demo-wide.jpg',
+      url: `${import.meta.env.BASE_URL}samples/demo-wide.jpg`,
       fileName: 'ashfall_header_920x430.jpg',
       fileSize: 0,
       mimeType: 'image/jpeg',
@@ -66,7 +66,7 @@ function buildDemoAssets(title: string): Partial<Record<CapsuleSlotId, UploadedA
     small: {
       id: 'demo-small',
       slotId: 'small',
-      url: '/samples/demo-wide.jpg',
+      url: `${import.meta.env.BASE_URL}samples/demo-wide.jpg`,
       fileName: 'ashfall_small_462x174.jpg',
       fileSize: 0,
       mimeType: 'image/jpeg',
@@ -78,7 +78,7 @@ function buildDemoAssets(title: string): Partial<Record<CapsuleSlotId, UploadedA
     main: {
       id: 'demo-main',
       slotId: 'main',
-      url: '/samples/demo-wide.jpg',
+      url: `${import.meta.env.BASE_URL}samples/demo-wide.jpg`,
       fileName: 'ashfall_main_1232x706.jpg',
       fileSize: 0,
       mimeType: 'image/jpeg',
@@ -90,7 +90,7 @@ function buildDemoAssets(title: string): Partial<Record<CapsuleSlotId, UploadedA
     vertical: {
       id: 'demo-vertical',
       slotId: 'vertical',
-      url: '/samples/demo-vertical.jpg',
+      url: `${import.meta.env.BASE_URL}samples/demo-vertical.jpg`,
       fileName: 'ashfall_vertical_748x896.jpg',
       fileSize: 0,
       mimeType: 'image/jpeg',
@@ -102,7 +102,7 @@ function buildDemoAssets(title: string): Partial<Record<CapsuleSlotId, UploadedA
     library_capsule: {
       id: 'demo-lib-cap',
       slotId: 'library_capsule',
-      url: '/samples/demo-vertical.jpg',
+      url: `${import.meta.env.BASE_URL}samples/demo-vertical.jpg`,
       fileName: 'ashfall_library_600x900.jpg',
       fileSize: 0,
       mimeType: 'image/jpeg',
@@ -114,7 +114,7 @@ function buildDemoAssets(title: string): Partial<Record<CapsuleSlotId, UploadedA
     library_hero: {
       id: 'demo-lib-hero',
       slotId: 'library_hero',
-      url: '/samples/demo-wide.jpg',
+      url: `${import.meta.env.BASE_URL}samples/demo-wide.jpg`,
       fileName: 'ashfall_hero_3840x1240.jpg',
       fileSize: 0,
       mimeType: 'image/jpeg',
@@ -142,7 +142,7 @@ function buildDemoScreenshots(): StoreScreenshot[] {
   return [
     {
       id: 'demo-shot-1',
-      url: '/samples/demo-wide.jpg',
+      url: `${import.meta.env.BASE_URL}samples/demo-wide.jpg`,
       fileName: 'ashfall_gameplay_01.jpg',
       fileSize: 0,
       naturalWidth: 1920,
@@ -152,7 +152,7 @@ function buildDemoScreenshots(): StoreScreenshot[] {
     },
     {
       id: 'demo-shot-2',
-      url: '/samples/demo-wide.jpg',
+      url: `${import.meta.env.BASE_URL}samples/demo-wide.jpg`,
       fileName: 'ashfall_gameplay_02.jpg',
       fileSize: 0,
       naturalWidth: 1920,
@@ -162,7 +162,7 @@ function buildDemoScreenshots(): StoreScreenshot[] {
     },
     {
       id: 'demo-shot-3',
-      url: '/samples/demo-wide.jpg',
+      url: `${import.meta.env.BASE_URL}samples/demo-wide.jpg`,
       fileName: 'ashfall_gameplay_03.jpg',
       fileSize: 0,
       naturalWidth: 1920,
@@ -172,7 +172,7 @@ function buildDemoScreenshots(): StoreScreenshot[] {
     },
     {
       id: 'demo-shot-4',
-      url: '/samples/demo-vertical.jpg',
+      url: `${import.meta.env.BASE_URL}samples/demo-vertical.jpg`,
       fileName: 'ashfall_gameplay_04.jpg',
       fileSize: 0,
       naturalWidth: 1920,
