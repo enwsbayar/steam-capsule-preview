@@ -2,7 +2,7 @@
 
 Capsulab is a local-first web app for previewing Steam capsule artwork, store page screenshots, and Steam Library assets before you upload them to Steamworks.
 
-Live app: https://steam-capsule-preview.vercel.app/
+Live app: https://bayo.studio/capsule/
 
 Everything runs in your browser. Files stay on your machine and are never uploaded to a server.
 
